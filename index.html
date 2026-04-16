@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسوعة الإعجاز العلمي | 20 آية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-bg: #020617;
+            --card-glass: rgba(30, 41, 59, 0.4);
+            --card-active: rgba(56, 189, 248, 0.15);
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-dim: #cbd5e1;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: radial-gradient(circle at top, #1e293b, #020617);
+            background-attachment: fixed;
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(2, 6, 23, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 { 
+            margin: 0; 
+            font-size: 2.2rem; 
+            text-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-glass);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 25px;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: rgba(30, 41, 59, 0.6);
+            border-color: var(--accent-color);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .card.active {
+            background: var(--card-active);
+            border-color: var(--accent-color);
+            backdrop-filter: blur(15px);
+        }
+
+        .badge {
+            font-size: 0.75rem;
+            color: var(--accent-color);
+            background: rgba(56, 189, 248, 0.15);
+            padding: 4px 12px;
+            border-radius: 50px;
+            margin-bottom: 15px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .verse {
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.7;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .explanation {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.5s ease;
+            font-size: 0.95rem;
+            color: var(--text-dim);
+            line-height: 1.8;
+            opacity: 0;
+        }
+
+        .card.active .explanation {
+            max-height: 400px;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(56, 189, 248, 0.3);
+            opacity: 1;
+        }
+
+        .icon-float {
+            position: absolute;
+            left: 25px;
+            top: 25px;
+            font-size: 1.4rem;
+            opacity: 0.2;
+            color: var(--accent-color);
+        }
+
+        footer { text-align: center; padding: 50px; color: var(--text-dim); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌙 سنريهم آياتنا</h1>
+    <p>تجلّيات الإعجاز العلمي في 20 آية قرآنية</p>
+</header>
+
+<div class="container">
+    <div class="card" onclick="toggleCard(this, '1.mp3')">
+        <span class="badge">الفلك</span><i class="fas fa-expand-arrows-alt icon-float"></i>
+        <div class="verse">"وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ"</div>
+        <div class="explanation">إشارة صريحة إلى تمدد الكون الذي اكتشفه العلم الحديث، حيث تبتعد المجرات عن بعضها باستمرار.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '2.mp3')">
+        <span class="badge">الفلك</span><i class="fas fa-circle-notch icon-float"></i>
+        <div class="verse">"فَلَا أُقْسِمُ بِالْخُنَّسِ الْجَوَارِ الْكُنَّسِ"</div>
+        <div class="explanation">وصف مذهل للثقوب السوداء التي تخنس (تختفي) وتكنس (تجذب وتلتهم) كل ما حولها بقوة جاذبيتها الهائلة.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '3.mp3')">
+        <span class="badge">الغلاف الجوي</span><i class="fas fa-shield-halved icon-float"></i>
+        <div class="verse">"وَجَعَلْنَا السَّمَاءَ سَقْفًا مَّحْفُوظًا"</div>
+        <div class="explanation">الغلاف الجوي يعمل كدرع يحمي الأرض من الإشعاعات الكونية القاتلة ومن ملايين النيازك يومياً.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '4.mp3')">
+        <span class="badge">الأجنة</span><i class="fas fa-baby icon-float"></i>
+        <div class="verse">"ثُمَّ خَلَقْنَا النُّطْفَةَ عَلَقَةً"</div>
+        <div class="explanation">الجنين في مرحلة مبكرة يبدو كالعلقة تماماً ويعلق بجدار الرحم ليتغذى على دماء الأم كما تفعل العلقة.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '5.mp3')">
+        <span class="badge">الجيولوجيا</span><i class="fas fa-mountain icon-float"></i>
+        <div class="verse">"وَالْجِبَالَ أَوْتَادًا"</div>
+        <div class="explanation">للجبال جذور تمتد عميقاً في القشرة الأرضية (أضعاف طولها الظاهر) لتثبيت القشرة الأرضية تماماً كالأوتاد.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '6.mp3')">
+        <span class="badge">الفضاء</span><i class="fas fa-star icon-float"></i>
+        <div class="verse">"النَّجْمُ الثَّاقِبُ"</div>
+        <div class="explanation">النجوم النابضة (Pulsars) التي تطرق السماء بموجات قوية منتظمة وتثقب الفضاء بضوئها وحركتها.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '7.mp3')">
+        <span class="badge">البحار</span><i class="fas fa-water icon-float"></i>
+        <div class="verse">"بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ"</div>
+        <div class="explanation">التقاء البحار بملوحة وحرارة مختلفة يخلق حاجزاً غير مرئي (البرزخ) يحافظ على خصائص كل بحر دون اختلاط تام.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '8.mp3')">
+        <span class="badge">بصمات</span><i class="fas fa-fingerprint icon-float"></i>
+        <div class="verse">"بَلَىٰ قَادِرِينَ عَلَىٰ أَن نُّسَوِّيَ بَنَانَهُ"</div>
+        <div class="explanation">البنان هي بصمة الإصبع التي لا تتطابق أبداً بين شخصين حتى التوائم، وهي قمة الإعجاز في التفرد الخلوي.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '9.mp3')">
+        <span class="badge">البحار العميقة</span><i class="fas fa-moon icon-float"></i>
+        <div class="verse">"ظُلُمَاتٌ فِي بَحْرٍ لُّجِّيٍّ يَغْشَاهُ مَوْجٌ"</div>
+        <div class="explanation">وصف للأمواج الداخلية في أعماق المحيطات التي تسبب ظلاماً دامساً، وهي حقيقة لم تُعرف إلا بالغواصات الحديثة.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '10.mp3')">
+        <span class="badge">الرياح</span><i class="fas fa-wind icon-float"></i>
+        <div class="verse">"وَأَرْسَلْنَا الرِّيَاحَ لَوَاقِحَ"</div>
+        <div class="explanation">الرياح تلقح السحب لتساقط المطر عبر تجميع حبيبات الماء، وتلقح النباتات عبر نقل حبوب اللقاح.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '11.mp3')">
+        <span class="badge">نقص الأكسجين</span><i class="fas fa-lungs icon-float"></i>
+        <div class="verse">"يَجْعَلْ صَدْرَهُ ضَيِّقًا حَرَجًا كَأَنَّمَا يَصَّعَّدُ فِي السَّمَاءِ"</div>
+        <div class="explanation">كلما ارتفعنا يقل الضغط الجوي ويقل الأكسجين فيضيق الصدر، وهو وصف لم يعرفه البشر قديماً إلا بالطيران الحديث.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '12.mp3')">
+        <span class="badge">الفيزياء الحيوية</span><i class="fas fa-seedling icon-float"></i>
+        <div class="verse">"فَإِذَا أَنزَلْنَا عَلَيْهَا الْمَاءَ اهْتَزَّتْ وَرَبَتْ"</div>
+        <div class="explanation">إعجاز في اختيار الألفاظ؛ "اهتزت" تصف حركة جزيئات التربة عند دخول الماء، و"ربت" تعني تمددت وزادت في الحجم لتنشيط التفاعلات.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '13.mp3')">
+        <span class="badge">دورة الماء</span><i class="fas fa-cloud-showers-heavy icon-float"></i>
+        <div class="verse">"وَالسَّمَاءِ ذَاتِ الرَّجْعِ"</div>
+        <div class="explanation">السماء ترجع بخار الماء مطراً، وترجع الموجات الكهرومغناطيسية للأرض وتطرد الأشعة الضارة للفضاء الخارجي.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '14.mp3')">
+        <span class="badge">الأعصاب</span><i class="fas fa-fire-alt icon-float"></i>
+        <div class="verse">"بَدَّلْنَاهُمْ جُلُودًا غَيْرَهَا لِيَذُوقُوا الْعَذَابَ"</div>
+        <div class="explanation">ثبت طبياً أن مستقبلات الألم تتركز في الجلد؛ فإذا احترق الجلد تماماً فُقد الإحساس بالألم، لذا يُبدل الجلد لاستمرار العذاب.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '15.mp3')">
+        <span class="badge">الدماغ</span><i class="fas fa-brain icon-float"></i>
+        <div class="verse">"نَاصِيَةٍ كَاذِبَةٍ خَاطِئَةٍ"</div>
+        <div class="explanation">منطقة الناصية (الفص الجبهي) هي المسؤولة عن الكذب والخطأ واتخاذ القرارات، وهو ما اكتشفه علم الأعصاب حديثاً.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '16.mp3')">
+        <span class="badge">الفلك</span><i class="fas fa-sync icon-float"></i>
+        <div class="verse">"وَكُلٌّ فِي فَلَكٍ يَسْبَحُونَ"</div>
+        <div class="explanation">جميع الأجرام السماوية من ذرات ومجرات في حالة حركة ودوران مغزلي مستمر، لا يوجد سكون مطلق في الكون.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '17.mp3')">
+        <span class="badge">الأرض</span><i class="fas fa-globe-africa icon-float"></i>
+        <div class="verse">"نَنقُصُهَا مِنْ أَطْرَافِهَا"</div>
+        <div class="explanation">انكماش الأرض عند القطبين وتآكل اليابسة، وهي حقائق جيولوجية وجغرافية متعلقة بشكل الأرض وتغيرات سواحلها.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '18.mp3')">
+        <span class="badge">المعادن</span><i class="fas fa-hammer icon-float"></i>
+        <div class="verse">"وَأَنزَلْنَا الْحَدِيدَ"</div>
+        <div class="explanation">الحديد عنصر غريب عن الأرض، نزل إليها عبر انفجارات نجمية ونيازك في بداية تكوينها ولم يتكون داخل نواتها.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '19.mp3')">
+        <span class="badge">التشريح</span><i class="fas fa-biohazard icon-float"></i>
+        <div class="verse">"وَسُقُوا مَاءً حَمِيمًا فَقَطَّعَ أَمْعَاءَهُمْ"</div>
+        <div class="explanation">إعجاز طبي؛ الأمعاء تحتوي على ملايين الانثناءات الدقيقة، والحرارة العالية تسبب تهتكاً فورياً في هذه الأنسجة مما يؤدي للموت.</div>
+    </div>
+    <div class="card" onclick="toggleCard(this, '20.mp3')">
+        <span class="badge">الضوء</span><i class="fas fa-sun icon-float"></i>
+        <div class="verse">"الشَّمْسَ ضِيَاءً وَالْقَمَرَ نُورًا"</div>
+        <div class="explanation">فرق دقيق؛ فالشمس مصدر ضوء ذاتي نتيجة الاحتراق (ضياء)، والقمر جسم معتم يعكس الضوء الساقط عليه فقط (نور).</div>
+    </div>
+</div>
+
+<footer>
+    <p>تم التطوير بواسطة <b>Eng Karim Jalal</b> &copy; 2026</p>
+</footer>
+
+<audio id="audio"></audio>
+
+<script>
+    function toggleCard(card, src) {
+        const isActive = card.classList.contains('active');
+        document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
+        
+        if (!isActive) {
+            card.classList.add('active');
+            let audio = document.getElementById("audio");
+            if (src) {
+                audio.src = src;
+                audio.play().catch(e => console.log("Audio logic error or missing file"));
+            }
+        }
+    }
+</script>
+
+</body>
+</html>
